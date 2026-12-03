@@ -1,4 +1,3 @@
-// Next.js 정적 내보내기(www/out)를 Vercel Build Output API v3 형식(www/.vercel/output)으로 감싼다.
 import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
