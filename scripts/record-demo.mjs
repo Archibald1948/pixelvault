@@ -1,5 +1,3 @@
-// README 용 데모 GIF 를 헤드리스 Chrome 으로 녹화한다.
-// 필요: Google Chrome, ffmpeg, bench/fixtures/*.jpg (cargo run --release -p pixelvault-core --example gen_bench_image)
 import { spawn, spawnSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
