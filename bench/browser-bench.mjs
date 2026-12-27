@@ -1,10 +1,10 @@
-// 벤치마크 페이지(/bench)를 헤드리스 Chrome 에서 돌리고 결과 마크다운을 저장한다.
 import { spawn } from "node:child_process";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+// 벤치마크 페이지(/bench)를 헤드리스 Chrome 에서 돌리고 결과 마크다운을 저장한다.
 const url = process.argv[2] ?? "http://localhost:3000/bench";
 const chromePath =
   process.env.CHROME ??
