@@ -2,7 +2,6 @@ import { readFileSync, existsSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Node 에서 pkg/ 의 wasm 을 직접 불러 처리 시간을 잰다. (브라우저 없이 빠르게 비교할 때)
 const here = dirname(fileURLToPath(import.meta.url));
 const pkgDir = join(here, "..", "pkg");
 const wasm = await import(join(pkgDir, "pixelvault.js"));
